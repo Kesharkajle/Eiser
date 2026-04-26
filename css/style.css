@@ -1,0 +1,306 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root {
+    --primary-bg-color: #4CAF50;
+    --primary-text-color: #4CAF50;
+}
+
+body {
+    font-family: "Raleway", sans-serif;
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.section-title {
+    text-align: center;
+    padding-top: 60px;
+    font-size: 40px;
+    padding-bottom: 30px;
+}
+/* ######## nav start ############## */
+header {
+    border-bottom: 2px solid #eee;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+}
+#logo img {
+    width: 80px;
+    margin-left: 40px;
+    transition: 0.3s;
+}
+.nav-menu {
+    display: flex;
+    list-style: none;
+}
+.nav-menu li {
+    padding: 0 20px;
+}
+.nav-menu li a {
+    color: #000;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+.nav-icons {
+    display: flex;
+    margin-right: 40px;
+}
+.social-icons i {
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+/* ######## Banner Section ######## */
+#banner-section {
+    background: url(../images/banner.png) no-repeat center/cover;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+#banner-section .container {
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: flex-start;
+    padding: 0 10%;
+}
+.banner-left-content {
+    max-width: 550px;
+    color: #fff;
+    text-align: left;
+}
+.banner-left-content h1 span.green {
+    color: #71cd14;
+}
+.banner-left-content span {
+    color: #71cd14;
+}
+#banner-section .banner-left-content .btn {
+    display: inline-block !important;
+    background-color: #71cd14 !important;
+    color: #ffffff !important;
+    padding: 15px 35px !important;
+    margin-top: 25px !important;
+    text-decoration: none !important;
+    border-radius: 4px;
+    font-weight: 500;
+    font-size: 14px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+#banner-section .banner-left-content .btn:hover {
+    background-color: #5bb00f !important;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.1);
+}
+.features-area {
+    padding: 60px 0;
+    background: #fff;
+}
+.features-area .row {
+    display: flex;
+    /* Boxes ko ek line mein lane ke liye */
+    justify-content: space-between;
+    gap: 20px;
+    /* Boxes ke beech ka gap */
+}
+.single-feature {
+    flex: 1;
+    /* Saare boxes barabar width ke honge */
+    padding: 40px 20px;
+    background: #f9f9ff;
+    /* Light background color */
+    text-align: center;
+    border: 1px solid #eeeeee;
+    transition: all 0.3s ease;
+}
+.single-feature:hover {
+    background: #fff;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+    /* Hover par shadow */
+    border-color: transparent;
+}
+.single-feature i {
+    font-size: 40px;
+    margin-bottom: 20px;
+    display: block;
+    color: #333;
+}
+.single-feature h3 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #222;
+}
+.single-feature p {
+    font-size: 14px;
+    color: #777;
+    margin: 0;
+}
+.featured-product-area {
+    padding: 80px 0;
+    background: #fff;
+}
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+.section-title h2 {
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+.section-title p {
+    color: #777;
+    font-size: 14px;
+}
+.product-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+.single-product {
+    flex: 1;
+    text-align: center;
+    background: #f9f9ff;
+    padding: 20px;
+    transition: 0.3s;
+}
+.single-product:hover {
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+}
+.product-img img {
+    width: 100%;
+    /* Image box ki width legi */
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+.product-content h4 {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: 500;
+    color: #222;
+}
+.product-content p {
+    color: #71cd14;
+    font-weight: 600;
+    margin-top: 10px;
+} 
+.offer-section {
+    background-color: #f9f9ff;
+    background-image: url('../images/offer-man.png');
+    background-repeat: no-repeat;
+    background-position: left center;
+    background-size: cover; 
+    width: 100%;
+    min-height: 500px; 
+    display: flex;
+    align-items: center; 
+}
+.offer-wrapper {
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: flex-end; 
+    padding: 0 15px;
+}
+.offer-content {
+    width: 50%; 
+    text-align: center;
+}
+.offer-content h1 {
+    font-size: 80px;
+    font-weight: 800;
+    margin: 15px 0;
+    color: #222;
+}
+.btn-discover {
+    display: inline-block;
+    background: #71cd14;
+    color: #fff;
+    padding: 14px 40px;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 2px;
+}
+/* 1. Main Section Padding */
+.new-product-area {
+    padding: 80px 0;
+    background: #fff;
+}
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+}
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+.section-title h2 {
+    font-size: 30px;
+    font-weight: 700;
+}
+.new-product-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 30px;
+}
+.large-item {
+    background: #f9f9ff;
+    padding: 40px;
+    text-align: center;
+    border: 1px solid #eee;
+}
+.large-item img {
+    max-width: 100%;
+    margin-top: 30px;
+}
+.small-product-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 20px;
+}
+
+.single-product {
+    text-align: center;
+    transition: 0.3s;
+}
+.img-bg {
+    background: #f9f9ff;
+    padding: 25px;
+    margin-bottom: 15px;
+    border: 1px solid #eee;
+}
+.single-product:hover .img-bg {
+    background: #edf0ff;
+}
+.img-bg img {
+    max-width: 100%;
+    height: auto;
+}
+.product-info h4 {
+    color: #71cd14; 
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+.product-info p {
+    font-weight: 700;
+    color: #222;
+}
+.product-info del {
+    color: #999;
+    font-weight: 400;
+    margin-left: 10px;
+}

@@ -25,6 +25,7 @@ body {
 /* ######## nav start ############## */
 header {
     border-bottom: 2px solid #eee;
+    
 }
 nav {
     display: flex;

@@ -1,9 +1,11 @@
 @import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
+
 :root {
     --primary-bg-color: #4CAF50;
     --primary-text-color: #4CAF50;
@@ -12,54 +14,65 @@
 body {
     font-family: "Raleway", sans-serif;
 }
+
 .container {
     max-width: 1200px;
     margin: 0 auto;
 }
+
 .section-title {
     text-align: center;
     padding-top: 60px;
     font-size: 40px;
     padding-bottom: 30px;
 }
+
 /* ######## nav start ############## */
 header {
     border-bottom: 2px solid #eee;
-    
+
 }
+
 nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 10px 0;
 }
+
 #logo img {
     width: 80px;
     margin-left: 40px;
     transition: 0.3s;
 }
+
 .nav-menu {
     display: flex;
     list-style: none;
 }
+
 .nav-menu li {
     padding: 0 20px;
 }
+
 .nav-menu li a {
     color: #000;
     text-decoration: none;
     text-transform: uppercase;
     font-size: 14px;
 }
+
 .nav-icons {
     display: flex;
     margin-right: 40px;
 }
+
 .social-icons i {
     padding: 10px;
     font-size: 16px;
     cursor: pointer;
 }
+
 /* ######## Banner Section ######## */
 #banner-section {
     background: url(../images/banner.png) no-repeat center/cover;
@@ -67,6 +80,7 @@ nav {
     display: flex;
     align-items: center;
 }
+
 #banner-section .container {
     width: 100%;
     margin: 0 auto;
@@ -74,17 +88,21 @@ nav {
     justify-content: flex-start;
     padding: 0 10%;
 }
+
 .banner-left-content {
     max-width: 550px;
     color: #fff;
     text-align: left;
 }
+
 .banner-left-content h1 span.green {
     color: #71cd14;
 }
+
 .banner-left-content span {
     color: #71cd14;
 }
+
 #banner-section .banner-left-content .btn {
     display: inline-block !important;
     background-color: #71cd14 !important;
@@ -99,14 +117,17 @@ nav {
     transition: all 0.3s ease;
     cursor: pointer;
 }
+
 #banner-section .banner-left-content .btn:hover {
     background-color: #5bb00f !important;
     box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.1);
 }
+
 .features-area {
     padding: 60px 0;
     background: #fff;
 }
+
 .features-area .row {
     display: flex;
     /* Boxes ko ek line mein lane ke liye */
@@ -114,6 +135,7 @@ nav {
     gap: 20px;
     /* Boxes ke beech ka gap */
 }
+
 .single-feature {
     flex: 1;
     /* Saare boxes barabar width ke honge */
@@ -124,52 +146,62 @@ nav {
     border: 1px solid #eeeeee;
     transition: all 0.3s ease;
 }
+
 .single-feature:hover {
     background: #fff;
     box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
     /* Hover par shadow */
     border-color: transparent;
 }
+
 .single-feature i {
     font-size: 40px;
     margin-bottom: 20px;
     display: block;
     color: #333;
 }
+
 .single-feature h3 {
     font-size: 16px;
     font-weight: 600;
     margin-bottom: 10px;
     color: #222;
 }
+
 .single-feature p {
     font-size: 14px;
     color: #777;
     margin: 0;
 }
+
 .featured-product-area {
     padding: 80px 0;
     background: #fff;
 }
+
 .section-title {
     text-align: center;
     margin-bottom: 50px;
 }
+
 .section-title h2 {
     font-size: 30px;
     font-weight: 700;
     letter-spacing: 1px;
     margin-bottom: 15px;
 }
+
 .section-title p {
     color: #777;
     font-size: 14px;
 }
+
 .product-row {
     display: flex;
     justify-content: space-between;
     gap: 30px;
 }
+
 .single-product {
     flex: 1;
     text-align: center;
@@ -177,9 +209,11 @@ nav {
     padding: 20px;
     transition: 0.3s;
 }
+
 .single-product:hover {
     box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
 }
+
 .product-img img {
     width: 100%;
     /* Image box ki width legi */
@@ -187,46 +221,53 @@ nav {
     display: block;
     margin: 0 auto;
 }
+
 .product-content h4 {
     margin-top: 20px;
     font-size: 18px;
     font-weight: 500;
     color: #222;
 }
+
 .product-content p {
     color: #71cd14;
     font-weight: 600;
     margin-top: 10px;
-} 
+}
+
 .offer-section {
     background-color: #f9f9ff;
     background-image: url('../images/offer-man.png');
     background-repeat: no-repeat;
     background-position: left center;
-    background-size: cover; 
+    background-size: cover;
     width: 100%;
-    min-height: 500px; 
+    min-height: 500px;
     display: flex;
-    align-items: center; 
+    align-items: center;
 }
+
 .offer-wrapper {
     width: 100%;
     max-width: 1140px;
     margin: 0 auto;
     display: flex;
-    justify-content: flex-end; 
+    justify-content: flex-end;
     padding: 0 15px;
 }
+
 .offer-content {
-    width: 50%; 
+    width: 50%;
     text-align: center;
 }
+
 .offer-content h1 {
     font-size: 80px;
     font-weight: 800;
     margin: 15px 0;
     color: #222;
 }
+
 .btn-discover {
     display: inline-block;
     background: #71cd14;
@@ -236,41 +277,49 @@ nav {
     font-weight: 600;
     border-radius: 2px;
 }
+
 /* 1. Main Section Padding */
 .new-product-area {
     padding: 80px 0;
     background: #fff;
 }
+
 .container {
     max-width: 1140px;
     margin: 0 auto;
 }
+
 .section-title {
     text-align: center;
     margin-bottom: 50px;
 }
+
 .section-title h2 {
     font-size: 30px;
     font-weight: 700;
 }
+
 .new-product-wrapper {
     display: grid;
-    grid-template-columns: 1fr 1fr; 
+    grid-template-columns: 1fr 1fr;
     gap: 30px;
 }
+
 .large-item {
     background: #f9f9ff;
     padding: 40px;
     text-align: center;
     border: 1px solid #eee;
 }
+
 .large-item img {
     max-width: 100%;
     margin-top: 30px;
 }
+
 .small-product-container {
     display: grid;
-    grid-template-columns: 1fr 1fr; 
+    grid-template-columns: 1fr 1fr;
     gap: 20px;
 }
 
@@ -278,30 +327,303 @@ nav {
     text-align: center;
     transition: 0.3s;
 }
+
 .img-bg {
     background: #f9f9ff;
     padding: 25px;
     margin-bottom: 15px;
     border: 1px solid #eee;
 }
+
 .single-product:hover .img-bg {
     background: #edf0ff;
 }
+
 .img-bg img {
     max-width: 100%;
     height: auto;
 }
+
 .product-info h4 {
-    color: #71cd14; 
+    color: #71cd14;
     font-size: 14px;
     margin-bottom: 5px;
 }
+
 .product-info p {
     font-weight: 700;
     color: #222;
 }
+
 .product-info del {
     color: #999;
     font-weight: 400;
     margin-left: 10px;
+}
+
+.inspired-product-area {
+    padding: 80px 0;
+}
+
+.inspired-product-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.single-product {
+    text-align: left;
+    transition: 0.3s;
+}
+
+.product-img {
+    background: #f9f9ff;
+    padding: 40px 20px;
+    margin-bottom: 20px;
+    border: 1px solid #eee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.product-img img {
+    max-width: 100%;
+    transition: 0.3s;
+}
+
+.single-product:hover .product-img {
+    background: #edf0ff;
+    border-color: #71cd14;
+}
+
+.product-info h4 {
+    font-size: 14px;
+    font-weight: 500;
+    color: #777;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.product-info p {
+    font-size: 18px;
+    font-weight: 700;
+    color: #222;
+}
+
+.product-info del {
+    font-size: 14px;
+    color: #999;
+    font-weight: 400;
+    margin-left: 10px;
+}
+
+/* 1. Main Section Styling */
+.blog-area {
+    padding: 80px 0;
+    background: #fff;
+}
+
+.blog-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.single-blog {
+    flex: 1;
+    overflow: hidden;
+}
+
+.blog-img {
+    overflow: hidden;
+    position: relative;
+}
+
+.blog-img img {
+    width: 100%;
+    display: block;
+    transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.single-blog:hover .blog-img img {
+    transform: scale(1.1);
+}
+
+.blog-details {
+    padding-top: 20px;
+}
+
+.blog-meta {
+    margin-bottom: 10px;
+}
+
+.blog-meta span {
+    font-size: 13px;
+    color: #999;
+    margin-right: 15px;
+    font-weight: 400;
+}
+
+.blog-meta span i {
+    margin-right: 5px;
+}
+
+.blog-details a {
+    text-decoration: none;
+}
+
+.blog-details h4 {
+    font-size: 18px;
+    color: #222;
+    line-height: 26px;
+    margin-bottom: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.single-blog:hover h4 {
+    color: #71cd14;
+}
+
+.blog-details p {
+    font-size: 14px;
+    color: #777;
+    line-height: 24px;
+    margin-bottom: 15px;
+}
+
+.learn-more {
+    font-size: 13px;
+    font-weight: 600;
+    color: #222;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.learn-more i {
+    font-size: 12px;
+    margin-left: 5px;
+    transition: 0.3s;
+}
+
+.learn-more:hover {
+    color: #71cd14;
+}
+
+.learn-more:hover i {
+    margin-left: 10px;
+}
+
+.footer-area {
+    background: #04091e;
+    /* Dark Blue/Black Background */
+    padding: 100px 0 60px;
+    color: #fff;
+}
+
+.footer-row {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 150px;
+}
+
+.footer-col h4 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 30px;
+    color: #fff;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 12px;
+}
+
+.footer-col ul li a {
+    color: #777;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+    color: #71cd14;
+    /* Green hover */
+}
+.footer-col.newsletter {
+    flex: 2;
+}
+
+.newsletter p {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.subscribe-form {
+    display: flex;
+}
+
+.subscribe-form input {
+    background: #191d34;
+    border: none;
+    padding: 12px 15px;
+    color: #fff;
+    width: 100%;
+    outline: none;
+}
+
+.subscribe-form button {
+    background: #71cd14;
+    color: #fff;
+    border: none;
+    padding: 0 20px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+    margin-top: 80px;
+    padding-top: 30px;
+    border-top: 1px solid #191d34;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-bottom p {
+    color: #777;
+    font-size: 14px;
+}
+
+.green-text {
+    color: #71cd14;
+}
+
+.footer-social a {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    background: #191d34;
+    color: #fff;
+    text-align: center;
+    line-height: 40px;
+    margin-left: 10px;
+    transition: 0.3s;
+}
+
+.footer-social a:hover {
+    background: #71cd14;
 }

@@ -1,54 +1,120 @@
 @media (max-width: 600px) {
-    /* 1. Header ko stack karein */
     nav {
         flex-direction: column;
         padding: 20px 10px;
     }
+
     #logo img {
         margin-left: 0;
         margin-bottom: 15px;
     }
+
     .nav-menu {
-        flex-direction: column; 
+        flex-direction: column;
         text-align: center;
         gap: 10px;
     }
+
     .nav-icons {
         margin-right: 0;
         margin-top: 15px;
     }
+
     .banner-left-content {
         text-align: center;
         padding: 0 20px;
     }
+
     .banner-left-content h1 {
-        font-size: 28px; 
+        font-size: 28px;
     }
+
     .features-area .row {
         flex-direction: column;
     }
+
     .product-row {
         flex-direction: column;
     }
+
     .offer-section {
-        background-image: none; 
+        background-image: none;
         background-color: #f9f9ff;
         min-height: 300px;
     }
+
     .offer-content {
         width: 100%;
         padding: 20px;
     }
+
     .offer-content h1 {
         font-size: 45px;
     }
-        .new-product-wrapper {
-        grid-template-columns: 1fr; 
+
+    .new-product-wrapper {
+        grid-template-columns: 1fr;
     }
+
     .small-product-container {
-        grid-template-columns: 1fr; 
+        grid-template-columns: 1fr;
     }
+
     .large-item img {
-        max-width: 200px; 
+        max-width: 200px;
+    }
+
+    .inspired-product-row {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .inspired-product-area {
+        padding: 40px 0;
+    }
+
+    .product-img {
+        padding: 20px;
+    }
+
+    .section-title h2 {
+        font-size: 24px;
+    }
+    .blog-row {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .single-blog {
+        width: 100%;
+    }
+
+    .blog-details h4 {
+        font-size: 16px;
+    }
+
+    /* Footer Mobile Fix */
+    .footer-row {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-col.newsletter {
+        margin-top: 30px;
+    }
+
+    .subscribe-form {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .footer-bottom {
+        flex-direction: column-reverse;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .footer-social {
+        margin-bottom: 20px;
     }
 }
